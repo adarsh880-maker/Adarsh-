@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Adarsh A - Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    color:#333;
+}
+
+header{
+    background:#0d6efd;
+    color:white;
+    text-align:center;
+    padding:60px 20px;
+}
+
+header h1{
+    font-size:3rem;
+}
+
+header p{
+    margin-top:10px;
+    font-size:1.2rem;
+}
+
+section{
+    max-width:1000px;
+    margin:auto;
+    padding:40px 20px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    margin-bottom:20px;
+    border-radius:10px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+h2{
+    color:#0d6efd;
+    margin-bottom:15px;
+}
+
+.skills{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+}
+
+.skill{
+    background:#0d6efd;
+    color:white;
+    padding:10px 15px;
+    border-radius:20px;
+}
+
+button{
+    background:#0d6efd;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#084298;
+}
+
+footer{
+    text-align:center;
+    background:#222;
+    color:white;
+    padding:20px;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Adarsh A</h1>
+    <p>Diploma Student in Electrical & Electronics Engineering</p>
+</header>
+
+<section>
+
+    <div class="card">
+        <h2>About Me</h2>
+        <p>
+            Hello! I'm Adarsh A from Kuttippuram, Malappuram, Kerala.
+            I completed my Higher Secondary Education in Bio Science at
+            KMGVHSS Tavanur and currently pursuing a Diploma in Electrical
+            and Electronics Engineering at SSM Polytechnic.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Career Goal</h2>
+        <p>
+            My ambition is to become a successful Electrical Engineer and
+            contribute to innovative electrical and electronic technologies.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Skills</h2>
+        <div class="skills">
+            <div class="skill">Electrical Wiring</div>
+            <div class="skill">Welding</div>
+            <div class="skill">Basic Electronics</div>
+            <div class="skill">Arduino</div>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>Education</h2>
+        <ul>
+            <li>+2 Bio Science - KMGVHSS Tavanur</li>
+            <li>Diploma in Electrical & Electronics Engineering - SSM Polytechnic</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>Hobbies</h2>
+        <p>⚽ Playing Football</p>
+    </div>
+
+    <div class="card">
+        <h2>Contact</h2>
+        <p>Email: your-email@example.com</p>
+        <p>Phone: +91 XXXXX XXXXX</p>
+        <br>
+        <button onclick="showMessage()">Say Hello</button>
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 Adarsh A | Electrical & Electronics Engineering Student</p>
+</footer>
+
+<script>
+function showMessage(){
+    alert("Hello! Thank you for visiting Adarsh's Portfolio.");
+}
+</script>
+
+</body>
+</html>
